@@ -1,0 +1,138 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Sora", sans-serif;
+  background-color: #f5f6fa;
+  width: 100vw;
+}
+
+
+.home-container {
+max-width: 100vw;
+  margin: auto;
+
+}
+
+
+.ipocard {
+  background: #ffffff;
+  border-radius: 16px;
+  width: 100%;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+  overflow-x: auto;
+  
+}
+
+
+.ipo-table {
+width: 1200px;
+  border-collapse: collapse;
+}
+
+
+.ipo-table th {
+  text-align: center;
+  font-size: 14px;
+  font-weight: 600;
+  color: #6b7280;
+  padding: 14px 12px;
+  border-bottom: 1px solid #e5e7eb;
+  background-color: #e5e7eb;
+}
+
+
+
+
+
+
+.ipo-table td {
+  padding: 18px 12px;
+  vertical-align: middle;
+  border-bottom: 1px solid #eef0f3;
+}
+
+
+
+
+.company-logo {
+  width: 34px;
+  height: 34px;
+  border: 2px solid #e5e7eb;
+  border-radius: 50px;
+
+}
+.company-data {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.company-name {
+  margin: 0;
+  font-size: 17px;
+  font-weight: 600;
+  color: #111827;
+}
+.company-details {
+  display: flex;
+  flex-direction: column;
+  align-items:start;
+}
+.issue-date {
+  margin: 4px ;
+  font-size: 15px;
+  color: #6b7280;
+}
+
+
+.issue-size {
+  font-size: 16px;
+  font-weight: 600;
+  color: #111827;
+}
+
+
+.price-range {
+  font-size: 16px;
+  font-weight: 600;
+  color: #111827;
+}
+
+
+.min-invest-qty {
+  margin: 2px 0;
+  font-size: 16px;
+  color: #111827;
+  font-weight: 600;
+}
+.lots {
+  margin: 2px 0;
+  font-size: 14px;
+  color: #6b7280;
+}
+
+
+@media (max-width: 768px) {
+  .ipo-table thead {
+    display: none;
+  }
+
+  .ipo-table,
+  .ipo-table tbody,
+  .ipo-table tr,
+  .ipo-table td {
+
+    width: 100%;
+  }
+  .company-data {
+  display: flex;
+
+ justify-content: space-between;
+
+
+}
+  
+}
